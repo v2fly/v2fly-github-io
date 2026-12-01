@@ -1,5 +1,4 @@
 # DNS Server
-
 V2Ray has a built-in DNS server, which has two main purposes: matching routing rules according to the IP resolved from a domain, and traditional DNS function—resolving the target address to connect.
 
 :::tip
