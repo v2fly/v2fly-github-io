@@ -1,5 +1,5 @@
 # Novice Guide
-
+ 
 [Download and install](install.md) After V2Ray is installed, you need to configure it. For demonstration, only simple configuration methods are introduced here. If you need to configure more complex functions, please refer to the subsequent [Configuration Document](../config/overview.md).
 
 ## server
